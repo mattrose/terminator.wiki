@@ -2,6 +2,8 @@
 
 [Nightly GTK3 PPA packages miss python-cairo dependency](https://bugs.launchpad.net/terminator/+bug/1668575) really old, not applicable. 
 
+[CTRL+} and CTRL+{ do not work as keybindings](https://bugs.launchpad.net/terminator/+bug/999897) Still a bug.  Fixing it will be ... interesting
+
 [URL highlighting broken with VTE 0.60](https://bugs.launchpad.net/terminator/+bug/1867746) Fixed in GH.  
 
 ## High Bugs
@@ -22,7 +24,6 @@
 
 [Prefs Layout Gtk TreeView does not scroll to highlighted item even though the path is good] (https://bugs.launchpad.net/terminator/+bug/1474878) not so much a bug as a cri-de-coeur from @oddbodd.
 
-[CTRL+} and CTRL+{ do not work as keybindings](https://bugs.launchpad.net/terminator/+bug/999897) Still a bug.  Fixing it will be ... interesting
 [Restore windows after maximising one terminal doesn't restore to correct size](https://bugs.launchpad.net/terminator/+bug/1492047) Tried reproducing this using the config given in the bug and couldn't
 
 [non english keyboard breaks shortcuts](https://bugs.launchpad.net/terminator/+bug/1503313) Don't have a non-english kb to try this on, but I doubt it's still a problem as at least two of our users are from DE
