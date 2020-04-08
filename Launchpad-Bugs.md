@@ -1,8 +1,13 @@
-[Nightly GTK3 PPA packages miss python-cairo dependency](https://bugs.launchpad.net/terminator/+bug/1668575) really old, not applicable
-[URL highlighting broken with VTE 0.60](https://bugs.launchpad.net/terminator/+bug/1867746) Fixed in GH.
-[Right click and "hide on lose focus"](https://bugs.launchpad.net/terminator/+bug/843674) Valuable, should be ported
+## Critical Bugs
+
+[Nightly GTK3 PPA packages miss python-cairo dependency](https://bugs.launchpad.net/terminator/+bug/1668575) really old, not applicable. 
+[URL highlighting broken with VTE 0.60](https://bugs.launchpad.net/terminator/+bug/1867746) Fixed in GH.  
+
+## High Bugs
+
+[Right click and "hide on lose focus"](https://bugs.launchpad.net/terminator/+bug/843674) Valuable, should be ported. 
 [Terminator crashes on startup if Python 3.x is default Python interpreter](https://bugs.launchpad.net/terminator/+bug/1721991) fixed. obviously
-[Tabs resize with horizontal split, doesn't properly fill space](https://bugs.launchpad.net/terminator/+bug/566105 ) ancient, can't repro, assume fixed
+[Tabs resize with horizontal split, doesn't properly fill space](https://bugs.launchpad.net/terminator/+bug/566105 ) ancient, can't repro, assume fixed. 
 $PWD is defaulting to / in split window when using screen with exec https://bugs.launchpad.net/terminator/+bug/1110773, anyone else want to try to reproduce this?
 Inconsistent behaviour when hiding window https://bugs.launchpad.net/terminator/+bug/1201724, cannot reproduce with current code, assuming fixed.
 No way to bring Terminator back when is minimized https://bugs.launchpad.net/terminator/+bug/1390181 Honestly, this seems like the user painted himself into a corner.
